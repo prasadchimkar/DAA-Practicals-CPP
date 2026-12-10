@@ -156,27 +156,29 @@ python Practical_13_threaded_bst.py
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=prasadchimkar&show_icons=true&theme=tokyonight&hide_border=true" width="95%"/>
+<a href="https://github.com/prasadchimkar">
+<img src="https://github-stats-extended.vercel.app/api?username=prasadchimkar&show_icons=true&theme=tokyonight&hide_border=true" alt="Prasad's GitHub Statistics" width="95%"/>
+</a>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prasadchimkar&layout=compact&theme=tokyonight&hide_border=true" width="75%"/>
+<br/>
+
+<a href="https://github.com/prasadchimkar">
+<img src="https://github-stats-extended.vercel.app/api/top-langs?username=prasadchimkar&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Most Used Languages" width="75%"/>
+</a>
+
+<br/>
+
+<a href="https://github.com/prasadchimkar">
+<img src="https://streak-stats.demolab.com/?user=prasadchimkar&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" width="95%"/>
+</a>
 
 </div>
 
----
-
-## 🔥 GitHub Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=prasadchimkar&theme=tokyonight&hide_border=true" width="95%"/>
-
-</div>
-
----
 
 ## 🎯 My Learning Goals
 
