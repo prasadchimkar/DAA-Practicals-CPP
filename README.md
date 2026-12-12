@@ -157,29 +157,6 @@ python Practical_13_threaded_bst.py
 ---
 
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<a href="https://github.com/prasadchimkar">
-<img src="https://github-stats-extended.vercel.app/api?username=prasadchimkar&show_icons=true&theme=tokyonight&hide_border=true" alt="Prasad's GitHub Statistics" width="95%"/>
-</a>
-
-<br/>
-
-<a href="https://github.com/prasadchimkar">
-<img src="https://github-stats-extended.vercel.app/api/top-langs?username=prasadchimkar&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Most Used Languages" width="75%"/>
-</a>
-
-<br/>
-
-<a href="https://github.com/prasadchimkar">
-<img src="https://streak-stats.demolab.com/?user=prasadchimkar&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" width="95%"/>
-</a>
-
-</div>
-
-
 ## 🎯 My Learning Goals
 
 - Understand algorithm design techniques.
